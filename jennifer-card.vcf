@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Nguyen;Jennifer;;;
+FN:Jennifer Nguyen
+ORG:Craven Consulting
+TITLE:Tax Manager
+EMAIL;TYPE=INTERNET,WORK:jennifer@craven.consulting
+END:VCARD
